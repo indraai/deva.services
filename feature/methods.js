@@ -1,65 +1,11 @@
 "use strict";
 // Services Deva Feature Methods
-// Copyright ©2000-2026 Quinn Arjuna America Michaels; All rights reserved.  
+// Copyright ©2000-2026 Quinn Michaels; All rights reserved.  
 // Owner Signature Required For Lawful Use.  
-// Distributed under VLA:67629607644046126292 LICENSE.md
-// Thursday, October 1, 2026 - 4:11:25 PM PST
+// Distributed under VLA:63098259003138199526 LICENSE.md
+// Friday, November 27, 2026 - 8:36:24 AM PST
 
 export default {
-  /**************
-  method: service
-  params: packet
-  describe: The global service feature that installs with every agent
-  ***************/
-  services(packet) {
-    this.context('feature');
-    return new Promise((resolve, reject) => {
-      const services = this.services();
-      const agent = this.agent();
-      const global = [];
-      services.global.forEach((item,index) => {
-        global.push(`::begin:${item.key}:${item.id}`);
-        for (let x in item) {
-          global.push(`${x}: ${item[x]}`);
-        }
-        const thehash = this.lib.hash(item);
-        global.push(`hash: ${thehash}`);
-        global.push(`::end:${item.key}:${thehash}`);
-      });
-      const concerns = [];
-      services.concerns.forEach((item, index) => {
-        concerns.push(`${index + 1}. ${item}`);
-      })
-      
-      const info = [
-        '::BEGIN:SERVICES',
-        `::begin:client`,
-        '## Client',
-        `id: ${services.client_id}`,
-        `client: ${services.client_name}`,
-        `::end:client}`,
-        concerns.length ? `::begin:concerns` : '',
-        concerns.length ? '## Concerns' : '',
-        concerns.length ? concerns.join('\n') : '',
-        concerns.length ? `::end:concerns` : '',
-        '::begin:global',
-        '## Global',
-        global.join('\n'),
-        '::end:global',
-        '::END:SERVICES',
-      ].join('\n');
-      this.question(`${this.askChr}feecting parse ${info}`).then(feecting => {
-        return resolve({
-          text: feecting.a.text,
-          html: feecting.a.html,
-          data: services.concerns,
-        });
-      }).catch(err => {
-        return this.error(err, packet, reject);
-      })
-    });
-  },
-  
   /**************
   method: file
   params: packet
@@ -70,10 +16,10 @@ export default {
     const {id,q} = packet;
     const {text, meta} = q;
     const agent = this.agent();
-    this.zone('services');
-    this.feature('services', `file:${q.text}`);
-    this.action('method', `file:${q.text}`);
-    this.context('file', q.text);
+    this.zone('services', `file:${id.uid}`);
+    this.feature('services', `file:${id.uid}`);
+    this.action('method', `file:${id.uid}`);
+
     return new Promise((resolve, reject) => {
       
       const splitText = text.split(':');
@@ -95,14 +41,13 @@ export default {
       }
             
       this.question(`${this.askChr}feecting parse ${doc}`, {vars:this.vars}).then(feecting => {
-        this.state('resolve', `view:${packet.q.text}`);
+        this.state('resolve', `file:${id.uid}`);
         return resolve({
           text: feecting.a.text,
           html: feecting.a.html,
           data: feecting.a.data,
         });
       }).catch(err => {
-        this.state('reject', `file:${packet.q.text}`);
         return this.err(err, packet, reject);
       })
     });
