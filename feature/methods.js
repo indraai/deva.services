@@ -26,10 +26,10 @@ export default {
 			const area = meta.params[1] ? meta.params[1] : 'public';
 			const part = splitText[1] ? splitText[1].toUpperCase() : 'MAIN';
 			const docName = splitText[0].length ? splitText[0] + '.feecting' : 'main.feecting';
-			const docPath = this.lib.path.join(this.config.dir, area, agent.key, docName);               
+			const docPath = this.lib.path.join(this.config.dir, area, agent.key, docName);
 			let doc = false;
 			try {
-				const doc_file = this.lib.fs.readFileSync(docPath, 'utf8');  
+				const doc_file = this.lib.fs.readFileSync(docPath, 'utf8');
 				const doc_content = doc_file.split(`::BEGIN:${part}`)[1].split(`::END:${part}`)[0];
 				doc = [
 					`${this.container.begin}:FILE:${part.toUpperCase()}:${id.uid}`,
