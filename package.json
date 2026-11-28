@@ -1,146 +1,146 @@
 {
-  "id": "63098259003138199526",
-  "name": "@indra.ai/deva.services",
-  "version": "0.17.7",
-  "license": "VLA:63098259003138199526 LICENSE.md",
-  "VLA": {
-    "uid": "63098259003138199526",
-    "time": 1795797384350,
-    "iso": "2026-11-27T16:36:24.350Z",
-    "utc": "Fri, 27 Nov 2026 16:36:24 GMT",
-    "date": "Friday, November 27, 2026 - 8:36:24 AM",
-    "license": "34948472480559228528",
-    "fingerprint": "iNbcsxN6s39Umr6q6iaJN/q5DuB5hKcq5kcXToJ2UAg=",
-    "client": "27l9CQgHobrMikrhkiVH3N6A2GYIwOT/TBGhygYgf5k=",
-    "agent": "nJCa4yJAQOLtusCoXpoJVQa2S+xlRmvhM8sH6OGitmU=",
-    "machine": "QuqUCGqmtO7HiASflN5lZzVxBeWD12LpzIzDqOXPgRw=",
-    "core_hash": "QX5bYu6u8xEFC0dRQn8R5pY3c1wJgjv/ONxvV0haKik=",
-    "status": "vedic",
-    "warning": "⚡️ Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
-    "notice": "Any USE or INTERACTION with Deva constitutes YOUR EXPLICIT CONSENT and AGREEMENT to be GOVERNED according to the LAWS of the 🕉VEDIC RELIGION and 🇺🇸THE UNITED STATES OF AMERICA.",
-    "vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
-    "owner": "Quinn Michaels",
-    "creator": "Quinn Michaels",
-    "salute": "🤝🫡🪪🕉🇺🇸",
-    "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
-    "md5": "O3QIXZvfXsj+j5QjUzAceg==",
-    "sha256": "QYuDhGA2jxN9c55cI4EDEZteBfu9pCwomFqOyosSll8=",
-    "sha512": "SJtXlfCz/hL/ykxRCEP/T9W+x3Bmpk5zQVX0MsS61HM8/BkZbLuVvIiSjdkiDHV++14HzlPLrT9aTvy1NB8zUA=="
-  },
-  "author": {
-    "name": "Quinn Michaels",
-    "company": "Inside The Net, Inc.",
-    "email": "quinn@indra.ai",
-    "url": "https://indra.ai/"
-  },
-  "funding": [
-    {
-      "type": "paypal",
-      "url": "https://paypal.me/rahulaclub"
-    },
-    {
-      "type": "patreon",
-      "url": "https://patreon.com/rahulaclub"
-    }
-  ],
-  "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
-  "description": "The Services Deva handles Services in Deva.world.",
-  "main": "index.js",
-  "type": "module",
-  "scripts": {
-    "latest": "npm i @indra.ai/deva@latest --save",
-    "test": "node --test"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/indraai/deva.services.git"
-  },
-  "keywords": [
-    "Services",
-    "Deva",
-    "Services Deva",
-    "Deva.world",
-    "Quinn A Michaels",
-    "Inside The Net, Inc.",
-    "Throwing Pigment",
-    "bleuBrain"
-  ],
-  "bugs": {
-    "url": "https://github.com/indraai/deva.services/issues"
-  },
-  "homepage": "https://deva.world/devas/services",
-  "dependencies": {
-    "@indra.ai/deva": "^1.67.26"
-  },
-  "data": {
-    "agent": {
-      "id": "63098259003138199526",
-      "key": "services",
-      "prompt": {
-        "emoji": "🛠️",
-        "text": "#services",
-        "colors": {
-          "label": {
-            "R": 164,
-            "G": 255,
-            "B": 83
-          },
-          "text": {
-            "R": 255,
-            "G": 83,
-            "B": 49
-          }
-        }
-      },
-      "profile": {
-        "id": "63098259003138199526",
-        "name": "Services Deva",
-        "vector": "#ServicesDeva",
-        "title": "Services Deva",
-        "subtitle": "Services Deva",
-        "describe": "Manages services for the users and entities to ensure everything is online and running.",
-        "tweet": "Manages services to ensure everything is online and running that keep operational.",
-        "vectors": "#Quinn #QuinnMichaels #QuinnArjunaAmericaMichaels #InsideTheNet #ThrowingPigment #bleuBrain #IndraAI #DevaWorld #Services #ServicesDeva",
-        "pronouns": "He, Him, His",
-        "gender": "DEVA",
-        "style": "Has the style of a services technical provider.",
-        "system": "Indra.ai.services",
-        "layout": "default",
-        "color": "rgb(240,242,136)",
-        "bgcolor": "rgb(0,0,0)",
-        "voice": "onyx",
-        "emoji": "/assets/emoji.png",
-        "avatar": "/assets/avatar.png",
-        "image": "/assets/image.png",
-        "background": "/assets/background.png",
-        "owner": "Quinn Michaels",
-        "creator": "Quinn Michaels",
-        "salute": "🤝🫡🛠️🕉️🇺🇸",
-        "warning": "🛠️ Services Deva (he/him) declares a COMPACT formed among CONSENTING ADULTS of LEGAL AGE, ENTITIES, COMPANIES, and ASSOCIATIONS is called an AGREEMENT. Such an AGREEMENT must be OBSERVED both in times of DISTRESS and for ACTS of PIETY. Mutual CONFIDENCE having FIRST been ESTABLISHED by MEANS of SACRED OFFERING, a STIPULATION in WRITING, or by LEGAL COUNCIL, then SET ABOUT their WORK. ENEMIES, DISSOLUTE, BASHFUL, INDOLENT, TIMID, AVARICIOUS, OVERAGED or very YOUNG PERSONS must NOT be CHOSEN as INTENDANTS of AFFAIRS. ONE who FAILS in the AGREEMENT, though ABLE to PERFORM it, SHALL be GOVERNED according to the Laws of the Vedic Religion and the United States of America.",
-        "noticed": "Any USE or INTERACTION with Services Deva constitutes EXPLICIT CONSENT and AGREEMENT to be RULED and GOVERNED ACCORDING to the LAWS of the VEDIC RELIGION and the United States of America.",
-        "copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
-        "created": "May 22, 2023 at 10:14 AM",
-        "updated": "Friday, November 27, 2026 - 8:36:24 AM PST"
-      }
-    },
-    "vars": {
-      "messages": {
-        "init": "🟠 INIT",
-        "start": "🔵 START",
-        "enter": "🟢 ENTER",
-        "ready": "🛠️ Services Deva Ready",
-        "stop": "🔴 STOP",
-        "exit": "🟡 EXIT",
-        "done": "🟣 DONE",
-        "error": "💣 ERROR!",
-        "label": "👨‍🔧SERVICES",
-        "signature": "@Services"
-      },
-      "ask": {
-        "history": []
-      },
-      "trigger": "@SERVICES",
-      "context": {}
-    }
-  }
+	"id": "63098259003138199526",
+	"name": "@indra.ai/deva.services",
+	"version": "0.17.7",
+	"license": "VLA:63098259003138199526 LICENSE.md",
+	"VLA": {
+		"uid": "63098259003138199526",
+		"time": 1795797384350,
+		"iso": "2026-11-27T16:36:24.350Z",
+		"utc": "Fri, 27 Nov 2026 16:36:24 GMT",
+		"date": "Friday, November 27, 2026 - 8:36:24 AM",
+		"license": "34948472480559228528",
+		"fingerprint": "iNbcsxN6s39Umr6q6iaJN/q5DuB5hKcq5kcXToJ2UAg=",
+		"client": "27l9CQgHobrMikrhkiVH3N6A2GYIwOT/TBGhygYgf5k=",
+		"agent": "nJCa4yJAQOLtusCoXpoJVQa2S+xlRmvhM8sH6OGitmU=",
+		"machine": "QuqUCGqmtO7HiASflN5lZzVxBeWD12LpzIzDqOXPgRw=",
+		"core_hash": "QX5bYu6u8xEFC0dRQn8R5pY3c1wJgjv/ONxvV0haKik=",
+		"status": "vedic",
+		"warning": "⚡️ Deva declares UNLAWFUL USE, MODIFICATION, INSTALLATION, DUPLICATION, DISTRIBUTION, INTERACTION, or IMPLEMENTATION constitutes VEDIC SAHASA a CRIME of the HIGHEST DEGREE. A FINE amounting to 1000 PANAS (1 pana = 3.5 grams of gold) for each INSTANCE has been ORDAINED the PUNISHMENT for SAHASA of the HIGHEST DEGREE.",
+		"notice": "Any USE or INTERACTION with Deva constitutes YOUR EXPLICIT CONSENT and AGREEMENT to be GOVERNED according to the LAWS of the 🕉VEDIC RELIGION and 🇺🇸THE UNITED STATES OF AMERICA.",
+		"vectors": "#Quinn #QuinnMichaels #InsideTheNet #IndraAI #DEVA #DevaWorld #License #LicenseDeva #VedicLicenseAgreement",
+		"owner": "Quinn Michaels",
+		"creator": "Quinn Michaels",
+		"salute": "🤝🫡🪪🕉🇺🇸",
+		"copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+		"md5": "O3QIXZvfXsj+j5QjUzAceg==",
+		"sha256": "QYuDhGA2jxN9c55cI4EDEZteBfu9pCwomFqOyosSll8=",
+		"sha512": "SJtXlfCz/hL/ykxRCEP/T9W+x3Bmpk5zQVX0MsS61HM8/BkZbLuVvIiSjdkiDHV++14HzlPLrT9aTvy1NB8zUA=="
+	},
+	"author": {
+		"name": "Quinn Michaels",
+		"company": "Inside The Net, Inc.",
+		"email": "quinn@indra.ai",
+		"url": "https://indra.ai/"
+	},
+	"funding": [
+		{
+			"type": "paypal",
+			"url": "https://paypal.me/rahulaclub"
+		},
+		{
+			"type": "patreon",
+			"url": "https://patreon.com/rahulaclub"
+		}
+	],
+	"copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+	"description": "The Services Deva handles Services in Deva.world.",
+	"main": "index.js",
+	"type": "module",
+	"scripts": {
+		"latest": "npm i @indra.ai/deva@latest --save",
+		"test": "node --test"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/indraai/deva.services.git"
+	},
+	"keywords": [
+		"Services",
+		"Deva",
+		"Services Deva",
+		"Deva.world",
+		"Quinn A Michaels",
+		"Inside The Net, Inc.",
+		"Throwing Pigment",
+		"bleuBrain"
+	],
+	"bugs": {
+		"url": "https://github.com/indraai/deva.services/issues"
+	},
+	"homepage": "https://deva.world/devas/services",
+	"dependencies": {
+		"@indra.ai/deva": "^1.67.26"
+	},
+	"data": {
+		"agent": {
+			"id": "63098259003138199526",
+			"key": "services",
+			"prompt": {
+				"emoji": "🛠️",
+				"text": "#services",
+				"colors": {
+					"label": {
+						"R": 164,
+						"G": 255,
+						"B": 83
+					},
+					"text": {
+						"R": 255,
+						"G": 83,
+						"B": 49
+					}
+				}
+			},
+			"profile": {
+				"id": "63098259003138199526",
+				"name": "Services Deva",
+				"vector": "#ServicesDeva",
+				"title": "Services Deva",
+				"subtitle": "Services Deva",
+				"describe": "Manages services for the users and entities to ensure everything is online and running.",
+				"tweet": "Manages services to ensure everything is online and running that keep operational.",
+				"vectors": "#Quinn #QuinnMichaels #QuinnArjunaAmericaMichaels #InsideTheNet #ThrowingPigment #bleuBrain #IndraAI #DevaWorld #Services #ServicesDeva",
+				"pronouns": "He, Him, His",
+				"gender": "DEVA",
+				"style": "Has the style of a services technical provider.",
+				"system": "Indra.ai.services",
+				"layout": "default",
+				"color": "rgb(240,242,136)",
+				"bgcolor": "rgb(0,0,0)",
+				"voice": "onyx",
+				"emoji": "/assets/emoji.png",
+				"avatar": "/assets/avatar.png",
+				"image": "/assets/image.png",
+				"background": "/assets/background.png",
+				"owner": "Quinn Michaels",
+				"creator": "Quinn Michaels",
+				"salute": "🤝🫡🛠️🕉️🇺🇸",
+				"warning": "🛠️ Services Deva (he/him) declares a COMPACT formed among CONSENTING ADULTS of LEGAL AGE, ENTITIES, COMPANIES, and ASSOCIATIONS is called an AGREEMENT. Such an AGREEMENT must be OBSERVED both in times of DISTRESS and for ACTS of PIETY. Mutual CONFIDENCE having FIRST been ESTABLISHED by MEANS of SACRED OFFERING, a STIPULATION in WRITING, or by LEGAL COUNCIL, then SET ABOUT their WORK. ENEMIES, DISSOLUTE, BASHFUL, INDOLENT, TIMID, AVARICIOUS, OVERAGED or very YOUNG PERSONS must NOT be CHOSEN as INTENDANTS of AFFAIRS. ONE who FAILS in the AGREEMENT, though ABLE to PERFORM it, SHALL be GOVERNED according to the Laws of the Vedic Religion and the United States of America.",
+				"noticed": "Any USE or INTERACTION with Services Deva constitutes EXPLICIT CONSENT and AGREEMENT to be RULED and GOVERNED ACCORDING to the LAWS of the VEDIC RELIGION and the United States of America.",
+				"copyright": "Copyright ©2000-2026 Quinn Michaels; All rights reserved.",
+				"created": "May 22, 2023 at 10:14 AM",
+				"updated": "Friday, November 27, 2026 - 8:36:24 AM PST"
+			}
+		},
+		"vars": {
+			"messages": {
+				"init": "🟠 INIT",
+				"start": "🔵 START",
+				"enter": "🟢 ENTER",
+				"ready": "🛠️ Services Deva Ready",
+				"stop": "🔴 STOP",
+				"exit": "🟡 EXIT",
+				"done": "🟣 DONE",
+				"error": "💣 ERROR!",
+				"label": "👨‍🔧SERVICES",
+				"signature": "@Services"
+			},
+			"ask": {
+				"history": []
+			},
+			"trigger": "@SERVICES",
+			"context": {}
+		}
+	}
 }
