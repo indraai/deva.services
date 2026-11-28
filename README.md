@@ -171,7 +171,7 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 - services comes online and walks to ready
 - services info matches the package
 - services agent matches the package
-- agent profile style matches the provider text
+- agent profile style matches the corrected provider text
 - services uid carries hash tiers and a fingerprint of its contents
 - services status returns the active-since string
 - services utils answer with trimmed text
