@@ -7,6 +7,74 @@
 
 export default {
 	/**************
+	method: feature
+	params: packet
+	describe: The global feature that installs with every agent
+	***************/
+	feature(packet) {
+		return new Promise((resolve, reject) => {
+			const {id, q} = packet;
+			const {params} = q.meta;
+			const ftr = params[1].toLowerCase() || 'license';
+			const ftrUP = ftr.toUpperCase();
+			const ftrCall = this[ftr]();
+			
+			const services = this.services();
+			const {restricted} = services.global
+
+			const agent = this.agent();
+	
+			const global = [];
+			
+			for (let key in ftrCall.global) {
+				if (key === 'restricted') continue; // continue if key restricted.
+				
+				const item = ftrCall.global[key];
+				if (item && typeof item === 'object') {
+					const blockId = item.id || key;
+					global.push(`::begin:global:${key}:${blockId}`);
+					for (let x in item) {
+						const val = restricted.find(r => r === x.toLowerCase()) ? '*******' : item[x];
+						global.push(`${x}: ${val}`);
+					}
+					global.push(`::end:global:${key}:${blockId}`);
+				} else {
+					const val = restricted.find(r => r === key.toLowerCase()) ? '*******' : item;
+					global.push(`${key}: ${val}`);
+				}
+			}
+	
+			const concerns = [];
+			ftrCall.concerns.forEach((item, index) => {
+				concerns.push(`${index + 1}. ${item}`);
+			})
+	
+			const info = [
+				`${this.container.begin}:${ftrUP}`,
+				'### Client',
+				`${this.box.begin}:client:${ftrCall.client_id}`,
+				`id: ${ftrCall.client_id}`,
+				`client: ${ftrCall.client_name}`,
+				'**concerns**',
+				concerns.join('\n'),
+				`${this.box.end}:client:${ftrCall.client_id}`,
+				'### Global',
+				global.join('\n'),
+				`${this.container.end}:${ftrUP}`,
+			].join('\n');
+			this.question(`${this.askChr}feecting parse ${info}`).then(feecting => {
+				return resolve({
+					text: feecting.a.text,
+					html: feecting.a.html,
+					data: ftrCall.concerns,
+				});
+			}).catch(err => {
+				return this.err(err, packet, reject);
+			})
+		});
+	},
+	
+	/**************
 	method: file
 	params: packet
 	describe: The view method replays the request to the view function to return
