@@ -21,7 +21,7 @@ const DIR = dirname(fileURLToPath(import.meta.url));
 const STAGES = ['start', 'enter', 'done', 'ready'];
 const TIERS = ['md5', 'sha256', 'sha512'];
 const PLACEHOLDER = /::[a-z-]+::|\{\{profile\.[a-z]+\}\}/;
-const FEATURE_KEYS = ['file'];
+const FEATURE_KEYS = ['feature', 'file'];
 
 const digest = (data, algo) => createHash(algo).update(JSON.stringify(data)).digest('base64');
 

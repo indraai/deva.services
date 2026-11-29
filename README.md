@@ -1,6 +1,6 @@
 # Services Deva
 
-Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `file` method lives in `feature/methods.js` and is bound at runtime by the feature loader.
+Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `feature` and `file` method lives in `feature/methods.js` and is bound at runtime by the feature loader.
 
 ## Requirements
 
@@ -137,7 +137,7 @@ After `init`, call the bound methods on `ServicesDeva.methods`.
 
 | Method | What it does |
 | --- | --- |
-| `file(packet)` | Reads `packet.q.text` as `name` or `name:PART` (the part defaults to `MAIN`) and `packet.q.meta.params[1]` as the area (default `public`). It builds the path from `this.config.dir`, the area, the agent key and the document name, reads that `.feecting` file, takes the `::BEGIN:<PART>` / `::END:<PART>` block, asks Feecting to parse it, and returns `{text, html, data}`. If the read or the parse fails, it returns `this.err(err, packet, reject)`. |
+| `feature(packet)` | Reads `packet.q.meta.params[1]` as the feature name (default `license`, lowercased). It loads that feature with `this[ftr]()`, reads the restricted list from `this.services().global`, walks the feature's `global` (skipping the `restricted` key itself), masks matching top-level and one-level-nested field names as `*******`, builds an info text with the client, the numbered concerns, and the global blocks, asks Feecting to parse it, and returns `{text, html, data}` where `data` is the feature's concerns. If the parse fails, it returns `this.err(err, packet, reject)`. |
 
 ## Help
 
@@ -147,7 +147,7 @@ Help lives in Feecting files. `help/main.feecting` is the main help page, with t
 
 | Name | Kind | What it does |
 | --- | --- | --- |
-| `file` | feature method | The method in `feature/methods.js`, bound at runtime from `client.features.services.methods`. |
+| `feature` | feature method | The method in `feature/methods.js` that prints one feature's client, concerns, and masked globals. Bound at runtime from `client.features.services.methods`. Called as `#services feature:<name>`. |
 | `translate`, `parse`, `process` | utils | Each returns its input trimmed. |
 | `onInit` | lifecycle | Runs `this.license_check(this.license().personal, this.info().VLA)`, then `this.start` if the check passes or `this.stop` if it does not. |
 | `onReady` | lifecycle | Reads `this.info().VLA` and prompts `🛠️ Services Deva Ready > VLA:63098259003138199526`. |
@@ -177,7 +177,7 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 - services utils answer with trimmed text
 - services vars include the ready message, trigger, and empty context
 - services help pages match the files and carry the package license
-- `feature/methods.js` exports only `file`
+- `feature/methods.js` exports only `feature` and `file`
 - feature methods from `feature/methods.js` load at runtime
 - services stops through the full chain
 - services refuses to start with a bad agent VLA
@@ -188,7 +188,7 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 | --- | --- |
 | `index.js` | The Services Deva: utils, empty `func`, `methods`, and `listeners`, and the `onInit`, `onReady`, and `onError` hooks. |
 | `package.json` | Package info, the package VLA, and the agent and vars data under `data`. |
-| `feature/methods.js` | The `file` feature method that the feature loader binds at runtime. |
+| `feature/methods.js` | The feature and file feature methods that the feature loader binds at runtime. |
 | `help/main.feecting` | The main help page and the license block. |
 | `help/corpus.feecting` | The help corpus. |
 | `index.test.js` | The tests. |
