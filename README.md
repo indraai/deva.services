@@ -1,6 +1,6 @@
 # Services Deva
 
-Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `feature` and `file` method lives in `feature/methods.js` and is bound at runtime by the feature loader.
+Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `feature` and `file` methods lives in `feature/methods.js` and is bound at runtime by the feature loader.
 
 ## Requirements
 
@@ -88,7 +88,7 @@ If the agent license check fails, Deva Core prompts the message, stops the Deva,
 
 ## Feature methods
 
-`feature/methods.js` exports `file`. The feature loader binds the exported methods at runtime from `client.features.services.methods` onto the Deva's `methods`. `index.js` itself sets `methods: {}`.
+`feature/methods.js` exports `feature` and `file`. The feature loader binds the exported methods at runtime from `client.features.services.methods` onto the Deva's `methods`. `index.js` itself sets `methods: {}`.
 
 ```js
 import ServicesDeva from '@indra.ai/deva.services';
@@ -147,7 +147,7 @@ Help lives in Feecting files. `help/main.feecting` is the main help page, with t
 
 | Name | Kind | What it does |
 | --- | --- | --- |
-| `feature` | feature method | The method in `feature/methods.js` that prints one feature's client, concerns, and masked globals. Bound at runtime from `client.features.services.methods`. Called as `#services feature:<name>`. |
+| `file` | feature method | The method in `feature/methods.js`, bound at runtime from `client.features.services.methods`. |
 | `translate`, `parse`, `process` | utils | Each returns its input trimmed. |
 | `onInit` | lifecycle | Runs `this.license_check(this.license().personal, this.info().VLA)`, then `this.start` if the check passes or `this.stop` if it does not. |
 | `onReady` | lifecycle | Reads `this.info().VLA` and prompts `🛠️ Services Deva Ready > VLA:63098259003138199526`. |
@@ -188,7 +188,7 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 | --- | --- |
 | `index.js` | The Services Deva: utils, empty `func`, `methods`, and `listeners`, and the `onInit`, `onReady`, and `onError` hooks. |
 | `package.json` | Package info, the package VLA, and the agent and vars data under `data`. |
-| `feature/methods.js` | The feature and file feature methods that the feature loader binds at runtime. |
+| `feature/methods.js` | The `feature` and `file` feature methods that the feature loader binds at runtime. |
 | `help/main.feecting` | The main help page and the license block. |
 | `help/corpus.feecting` | The help corpus. |
 | `index.test.js` | The tests. |
