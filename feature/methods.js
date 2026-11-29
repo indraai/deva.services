@@ -15,7 +15,7 @@ export default {
 		return new Promise((resolve, reject) => {
 			const {id, q} = packet;
 			const {params} = q.meta;
-			const ftr = params[1].toLowerCase() || 'license';
+			const ftr = (params[1] || 'license').toLowerCase();
 			const ftrUP = ftr.toUpperCase();
 			const ftrCall = this[ftr]();
 			
