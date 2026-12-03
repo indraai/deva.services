@@ -55,11 +55,6 @@ const ServicesDeva = new Deva({
 		this.prompt(`${this.vars.messages.ready} > VLA:${VLA.uid}`);
 		this.action('resolve', `onReady:${data.id.uid}`);
 		return resolve(data);
-	},
-	onError(err, data, reject) {
-		this.prompt(this.vars.messages.error);
-		console.log(err);
-		return reject(err);
-	},
+	}
 });
 export default ServicesDeva

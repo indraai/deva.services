@@ -153,7 +153,6 @@ Help lives in Feecting files. `help/main.feecting` is the main help page, with t
 | `translate`, `parse`, `process` | utils | Each returns its input trimmed. |
 | `onInit` | lifecycle | Runs `this.license_check(this.license().personal, this.info().VLA)`, then `this.start` if the check passes or `this.stop` if it does not. |
 | `onReady` | lifecycle | Reads `this.info().VLA` and prompts `🛠️ Services Deva Ready > VLA:63098259003138199526`. |
-| `onError` | lifecycle | Prompts `💣 ERROR!`, logs the error, and returns `reject(err)`. |
 
 The `vars` in `package.json` hold the prompt `messages`, the trigger `@SERVICES`, an empty `ask.history` array, and an empty `context` object. `func`, `methods`, and `listeners` in `index.js` start as empty objects.
 
@@ -169,7 +168,7 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 
 - services builds as a Deva and waits offline before init
 - services data has no placeholders left
-- `func`, `methods`, and `listeners` start empty, and `onInit`, `onReady`, and `onError` exist
+- `func`, `methods`, and `listeners` start empty, and `onInit` and `onReady` exist
 - services comes online and walks to ready
 - services info matches the package
 - services agent matches the package
@@ -188,7 +187,7 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 
 | File | What it holds |
 | --- | --- |
-| `index.js` | The Services Deva: utils, empty `func`, `methods`, and `listeners`, and the `onInit`, `onReady`, and `onError` hooks. |
+| `index.js` | The Services Deva: utils, empty `func`, `methods`, and `listeners`, and the `onInit` and `onReady` hooks. |
 | `package.json` | Package info, the package VLA, and the agent and vars data under `data`. |
 | `feature/methods.js` | The `feature` and `file` feature methods that the feature loader binds at runtime. |
 | `help/main.feecting` | The main help page and the license block. |
@@ -200,4 +199,4 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 Copyright ©2000-2026 Quinn Michaels; All rights reserved.  
 Owner Signature Required For Lawful Use.  
 Distributed under VLA:63098259003138199526 LICENSE.md
-Friday, November 27, 2026 - 8:36:24 AM PST
+Thursday, December 3, 2026 - 11:12:39 AM PST
