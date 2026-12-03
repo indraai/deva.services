@@ -2,7 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/@indra.ai/deva.services)](https://www.npmjs.com/package/@indra.ai/deva.services) [![Tests](https://github.com/indraai/deva.services/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.services/actions/workflows/test.yml)
 
-Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `feature` and `file` methods lives in `feature/methods.js` and is bound at runtime by the feature loader.
+Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `feature` and `file` methods live in `feature/methods.js` and is bound at runtime by the feature loader.
 
 ## Requirements
 
@@ -39,7 +39,7 @@ Services Deva reads two features from the client you pass to `init()`. The featu
 		"concerns": [],
 		"global": {},
 		"devas": {
-			"services": {"uid": "63098259003138199526"}
+			"services": {"uid": "37339291282613485598"}
 		}
 	},
 	"services": {
@@ -69,7 +69,7 @@ const services = await ServicesDeva.init(client); // client data provided by you
 console.log(services.id.uid);
 ```
 
-When the license checks pass, Services Deva walks start, enter, done and ready. In `onReady` it reads `this.info().VLA` and prompts `🛠️ Services Deva Ready > VLA:63098259003138199526`.
+When the license checks pass, Services Deva walks start, enter, done and ready. In `onReady` it reads `this.info().VLA` and prompts `🛠️ Services Deva Ready > VLA:37339291282613485598`.
 
 To shut it down:
 
@@ -152,7 +152,7 @@ Help lives in Feecting files. `help/main.feecting` is the main help page, with t
 | `file` | feature method | The method in `feature/methods.js`, bound at runtime from `client.features.services.methods`. |
 | `translate`, `parse`, `process` | utils | Each returns its input trimmed. |
 | `onInit` | lifecycle | Runs `this.license_check(this.license().personal, this.info().VLA)`, then `this.start` if the check passes or `this.stop` if it does not. |
-| `onReady` | lifecycle | Reads `this.info().VLA` and prompts `🛠️ Services Deva Ready > VLA:63098259003138199526`. |
+| `onReady` | lifecycle | Reads `this.info().VLA` and prompts `🛠️ Services Deva Ready > VLA:37339291282613485598`. |
 
 The `vars` in `package.json` hold the prompt `messages`, the trigger `@SERVICES`, an empty `ask.history` array, and an empty `context` object. `func`, `methods`, and `listeners` in `index.js` start as empty objects.
 
@@ -198,5 +198,5 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 
 Copyright ©2000-2026 Quinn Michaels; All rights reserved.  
 Owner Signature Required For Lawful Use.  
-Distributed under VLA:63098259003138199526 LICENSE.md
-Thursday, December 3, 2026 - 11:12:39 AM PST
+Distributed under VLA:37339291282613485598 LICENSE.md
+Sunday, July 5, 2026 - 2:08:24 PM PST
