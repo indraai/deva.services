@@ -1,12 +1,14 @@
 # Services Deva
 
+[![npm](https://img.shields.io/npm/v/@indra.ai/deva.services)](https://www.npmjs.com/package/@indra.ai/deva.services) [![Tests](https://github.com/indraai/deva.services/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.services/actions/workflows/test.yml)
+
 Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `feature` and `file` methods lives in `feature/methods.js` and is bound at runtime by the feature loader.
 
 ## Requirements
 
-- Node.js with npm. Services Deva's `package.json` sets no `engines`. Deva Core 1.67.26 declares `"node": ">=22"` and `"npm": ">=9.5.1"` in its own `package.json`.
+- Node.js with npm. Services Deva's `package.json` sets no `engines`. Deva Core declares `"node": ">=22"` and `"npm": ">=9.5.1"` in its own `package.json`.
 - A project with `"type": "module"` in its `package.json`. Services Deva is an ES module.
-- `@indra.ai/deva` `^1.67.26` (Deva Core). Services Deva lists it as a `dependency`.
+- `@indra.ai/deva` (Deva Core). Services Deva lists it as a `dependency`.
 
 ## Install
 
@@ -23,7 +25,7 @@ import ServicesDeva from '@indra.ai/deva.services';
 A running Deva carries two separate licenses, and each is checked on its own.
 
 - **The core license** comes through the client data as `client.VLA`. Deva Core checks it against the core package's VLA at the start of `init`.
-- **The agent license** comes through the license feature data as `features.license.devas.services`. Deva Core 1.67.26 checks it against the VLA in Services Deva's own `package.json` right after the features load and before the start chain. Services Deva also has an `onInit` of its own, which runs `this.license_check(this.license().personal, this.info().VLA)` and then `this.start` or `this.stop`.
+- **The agent license** comes through the license feature data as `features.license.devas.services`. Deva Core checks it against the VLA in Services Deva's own `package.json` right after the features load and before the start chain. Services Deva also has an `onInit` of its own, which runs `this.license_check(this.license().personal, this.info().VLA)` and then `this.start` or `this.stop`.
 
 The agent check compares the sha256 of the whole VLA object, so every field has to match exactly.
 
