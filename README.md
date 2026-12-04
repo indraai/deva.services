@@ -199,4 +199,4 @@ The `test` script is `node --test`. The tests build a stub client in code from t
 Copyright ©2000-2026 Quinn Michaels; All rights reserved.  
 Owner Signature Required For Lawful Use.  
 Distributed under VLA:37339291282613485598 LICENSE.md
-Sunday, July 5, 2026 - 2:08:24 PM PST
+Thursday, December 3, 2026 - 11:12:39 AM PST
