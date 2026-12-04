@@ -2,7 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/@indra.ai/deva.services)](https://www.npmjs.com/package/@indra.ai/deva.services) [![Tests](https://github.com/indraai/deva.services/actions/workflows/test.yml/badge.svg)](https://github.com/indraai/deva.services/actions/workflows/test.yml)
 
-Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `feature` and `file` methods live in `feature/methods.js` and is bound at runtime by the feature loader.
+Services Deva handles Services in Deva.world. It manages services for the users and entities to ensure everything is online and running. Its agent key is `services`. The package entry (`index.js`) exports a ready Deva with empty `func`, `methods`, and `listeners`. The `feature` and `file` methods live in `feature/methods.js` and are bound at runtime by the feature loader.
 
 ## Requirements
 
