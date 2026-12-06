@@ -139,7 +139,7 @@ After `init`, call the bound methods on `ServicesDeva.methods`.
 
 | Method | What it does |
 | --- | --- |
-| `feature(packet)` | Reads `packet.q.meta.params[1]` as the feature name (default `license`, lowercased). It loads that feature with `this[ftr]()`, reads the restricted list from this.services().global (an empty list when it is missing), masks matching top-level and one-level-nested field names as `*******`, builds an info text with the client, the numbered concerns, and the global blocks, asks Feecting to parse it, and returns `{text, html, data}` where `data` is the feature's concerns. If the parse fails, it returns `this.err(err, packet, reject)`. |
+| `feature(packet)` | Reads `packet.q.meta.params[1]` as the feature name (default `license`, lowercased). It loads that feature with `this[ftr]()`, reads the restricted list from `this.services().global` (an empty list when it is missing), masks matching top-level and one-level-nested field names as `*******`, builds an info text with the client, the numbered concerns, and the global blocks, asks Feecting to parse it, and returns `{text, html, data}` where `data` is the feature's concerns. If the parse fails, it returns `this.err(err, packet, reject)`. |
 
 ## Help
 
