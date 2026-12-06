@@ -20,7 +20,7 @@ export default {
 			const ftrCall = this[ftr]();
 			
 			const services = this.services();
-			const {restricted} = services.global
+			const {restricted = []} = services.global || {};
 
 			const agent = this.agent();
 	
