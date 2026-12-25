@@ -3,7 +3,7 @@
 # Owner Signature Required For Lawful Use.  
 # Distributed under VLA:37339291282613485598 LICENSE.md
 # Thursday, December 3, 2026 - 11:12:39 AM
-name: Services Deva Tests
+name: Services Tests
 
 on:
   push:

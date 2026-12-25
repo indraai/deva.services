@@ -5,6 +5,8 @@
 // Thursday, December 3, 2026 - 11:12:39 AM
 
 ::BEGIN:MAIN
+img: {{profile.image}}
+
 # {{profile.name}}
 
 {{profile}}
