@@ -145,8 +145,6 @@ export default {
 	describe: this method provides a global ask method to all agents.
 	***************/
 	async ask(packet) {
-		if (!this.vars.ask) return resolve('Ask not configured.');
-
 		this.zone('services', packet.id.uid);
 		this.feature('services', packet.id.uid);
 		this.action('services', `ask:${packet.id.uid}`);
@@ -155,13 +153,14 @@ export default {
 		const agent = this.agent();
 		const client = this.client();
 		const info = this.info();
-	
-		this.state('get', `corpus:${packet.id.uid}`);
-		const _corpus = await this.help('corpus', info.dir);
-		const corpus = await this.question(`${this.askChr}feecting parse ${_corpus}`);
-	
+
 		return new Promise((resolve, reject) => {
-	
+			if (!this.vars.ask) return resolve('Ask not configured.');
+
+			this.state('get', `corpus:${packet.id.uid}`);
+			const _corpus = await this.help('corpus', info.dir);
+			const corpus = await this.question(`${this.askChr}feecting parse ${_corpus}`);
+			
 			data.corpus = corpus.a.text;
 	
 			this.state('set', `history:${packet.id.uid}`);
